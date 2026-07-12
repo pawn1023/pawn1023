@@ -1,7 +1,7 @@
 <h1 align="center">Kindly Developer</h1>
 
 <div align="center">
-  <img src="https://count.getloli.com/@:pawn1023?theme=booru-jaypee&padding=7&scale=1&align=top&pixelated=1&darkmode=auto" />
+  <img src="https://count.getloli.com/@pawn1023?name=pawn1023&theme=green&padding=9&offset=30&align=bottom&scale=1&pixelated=0&darkmode=auto" />
 </div>
 
 <br clear="both">
