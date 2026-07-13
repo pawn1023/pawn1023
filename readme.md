@@ -2,11 +2,11 @@
 
 <div align="center">
 
-  <h3>
-    👋 You are my
-    <img src="https://count.getloli.com/@pawn1023?name=pawn1023&theme=kasuterura-4&padding=8&offset=30&align=bottom&scale=1&pixelated=0&darkmode=auto" height="32" />
-    visitor 🚀
-  </h3>
+  <p>
+    👋 You are my 
+    <img align="center" src="https://count.getloli.com/@pawn1023?name=pawn1023&theme=kasuterura-4&padding=8&offset=30&align=bottom&scale=1&pixelated=0&darkmode=auto" />
+    <b>visitor</b>!
+  </p>
 
 </div>
 
